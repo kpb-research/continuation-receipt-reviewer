@@ -1,0 +1,28 @@
+{
+  "outcome-a": {
+    "label": "Fictional document export",
+    "record": {
+      "receipt": "SYN-ORIGINAL-001",
+      "head": "1111111111111111111111111111111111111111",
+      "tree": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "stage": "PRODUCER_RESULT",
+      "next": "Check the fictional exported file.",
+      "evidence": "https://github.com/EXAMPLE_ONLY/NOT_A_REAL_REPOSITORY/issues/1"
+    }
+  },
+  "review-b": {
+    "label": "Fictional review lane",
+    "record": {
+      "receipt": "SYN-OTHER-001",
+      "head": "cccccccccccccccccccccccccccccccccccccccc",
+      "tree": "dddddddddddddddddddddddddddddddddddddddd",
+      "stage": "HOLD",
+      "next": "Await a fictional prerequisite.",
+      "evidence": "https://github.com/EXAMPLE_ONLY/NOT_A_REAL_REPOSITORY/issues/2"
+    }
+  },
+  "planned-c": {
+    "label": "Fictional empty lane",
+    "record": null
+  }
+}
