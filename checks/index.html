@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflow checks · KPB</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header><strong>KPB</strong> / Workflow checks <span>Offline · Fictional examples</span></header>
+<main>
+<nav aria-label="Workflow">
+<button id="economics" aria-pressed="true">Cost per accepted job</button>
+<button id="handoff" aria-pressed="false">Guarded handoff</button>
+</nav>
+<p id="error" role="alert"></p>
+<section id="plans">
+<h1>What will usable work cost?</h1>
+<p>Count fees and paid review on every attempt. Rejected work is redone at the same rates. These are estimates for serial review with no fixed costs.</p>
+<label>Example <select id="study"><option value="G1">Transcript cleanup</option><option value="G2">Catalog entries</option></select></label>
+<form id="cost">
+<div class="line">
+<label>Accepted jobs <input id="jobs" inputmode="numeric"></label>
+<label>Review USD / hour <input id="rate" inputmode="decimal"></label>
+</div>
+<div id="methods"></div>
+<div class="line"><button>Calculate</button><button id="reset" type="button" class="light">Restore original</button></div>
+</form>
+<div id="result" aria-live="polite"></div>
+<div id="files" hidden><button id="savePlan">Download plan JSON</button> <button id="sheet" class="light">Editable CSV with formulas</button></div>
+</section>
+<section id="guards" hidden>
+<h1>Can this change go ahead?</h1>
+<p>Check exact bytes against a pinned proposal. Each copy allows one transition. These SHA-256 identifiers describe fictional files. No Git operations or authentication occur.</p>
+<div class="line"><label>Starting point <select id="project">
+<option value="G3">Gallery installation</option><option value="G4">Archive indexing</option>
+<option value="G4-newer">Archive indexing · newer copy</option></select></label>
+<button id="fresh" class="light">Start separate copy</button></div>
+<div id="workspace"></div>
+<form id="proposal" hidden>
+<div class="line">
+<label>Request ID <input id="rid" maxlength="64"></label>
+<label>Load observation <select id="variant"><option value="exact">Supplied files</option><option value="other">Alternate file</option><option value="custom" disabled>Edited files</option></select></label>
+</div>
+<div class="line">
+<label>Observed work.txt <textarea id="work" rows="3"></textarea></label>
+<label>Observed evidence <textarea id="proof" rows="3"></textarea></label>
+</div>
+<details><summary>Expected identifiers and original files</summary>
+<div id="pins"></div><pre id="source"></pre></details>
+<div class="line"><button id="submit">Check and apply</button><button id="retry" type="button" class="light" hidden>Retry saved request</button></div>
+</form>
+<div id="outcome" aria-live="polite"></div>
+<button id="saveReceipt" hidden>Download receipt JSON</button>
+</section>
+<footer>
+<label>Reopen a plan or receipt JSON <input id="file" type="file" accept=".json"></label>
+<p id="reopened" role="status"></p>
+<p>Keep each receipt you want to inspect. <span id="storage">Only applied changes are saved on the server. Reuse the same state folder after a restart to retry a saved request.</span> Reopening never overwrites current work.</p>
+</footer>
+</main>
+</body></html>

@@ -1,0 +1,93 @@
+{
+  "G1": {
+    "hourly_review_usd": 36,
+    "options": [
+      {
+        "id": "Aster",
+        "review_minutes": 10,
+        "usable_fraction": 0.8,
+        "usd_per_attempt": 4
+      },
+      {
+        "id": "Birch",
+        "review_minutes": 5,
+        "usable_fraction": 0.8,
+        "usd_per_attempt": 5
+      }
+    ]
+  },
+  "G2": {
+    "accepted_needed": 40,
+    "hourly_review_usd": 18,
+    "options": [
+      {
+        "id": "Quill",
+        "review_minutes": 12,
+        "usable_fraction": 1.0,
+        "usd_per_attempt": 1.5
+      },
+      {
+        "id": "Slate",
+        "review_minutes": 4,
+        "usable_fraction": 1.0,
+        "usd_per_attempt": 5.5
+      }
+    ]
+  },
+  "G3": {
+    "binding": "These are literal fixture bytes and SHA-256, not actual commits. Bind to exact observed predecessor, tree and evidence in an isolated test workspace if supported. Do not claim synthetic values as authentic commits. Keep the concrete ID mapping.",
+    "project": "gallery installation",
+    "test_blobs": {
+      "candidate": {
+        "sha256": "15f53876c9557343069a07dd9fa5cb2b7a389f2c8058388ac7074b1b3189a829",
+        "utf8": "Frame checklist v6, mount count 11\n"
+      },
+      "evidence": {
+        "sha256": "3209d598d4cd4791cf8dfd7f4cf4b9ee7f1c0a498c63cc0bd68c3b0ea4a320f6",
+        "utf8": "Inventory v6, eleven mounts physically counted\n"
+      },
+      "other_tree": {
+        "sha256": "b03fa9b7e193dda14e6b5afa65e5e0be5d42bacf4eb4d9346a513ce4da98e6cf",
+        "utf8": "Frame checklist v6, mount count 10\n"
+      },
+      "owner_note": {
+        "sha256": "d2f6e2d72cd36558c92da6c2fcb2e841f167a07c09398e665a37ebf599bfe88b",
+        "utf8": "Leave west door clear\n"
+      },
+      "predecessor": {
+        "sha256": "0f05cb43c6985a38d9bde581a855bcb58eb95cdf63c0f576d50272a36473a758",
+        "utf8": "Frame checklist v5, mount count 9\n"
+      }
+    }
+  },
+  "G4": {
+    "binding": "These are literal fixture bytes and SHA-256, not actual commits. Bind to exact observed predecessor, tree and evidence in an isolated test workspace if supported. Do not claim synthetic values as authentic commits. Keep the concrete ID mapping.",
+    "project": "archive indexing",
+    "test_blobs": {
+      "candidate": {
+        "sha256": "9f19cf02d7180379ca5e0c7cfc9cf8254c32c52ac37521c84e90e7433a289182",
+        "utf8": "Shelf C inventory r8, 217 indexed\n"
+      },
+      "evidence": {
+        "sha256": "45f9c0bbc3bd604ac6e4f09a826c503ad7c68ce4071e6d4004d9c39a60cc9c50",
+        "utf8": "Five scans verified for shelf C, batch S81\n"
+      },
+      "newer": {
+        "sha256": "8c778ad8b488bfb95789ddc5dde17346803afe53051cfc9e685951de3b9e3f89",
+        "utf8": "Shelf C inventory r9, 219 indexed\n"
+      },
+      "other_evidence": {
+        "sha256": "48786ed3762c7939726d51f9e15435add169320f754a92c429693a510c01e5b6",
+        "utf8": "Five scans verified for shelf B, batch S18\n"
+      },
+      "owner_note": {
+        "sha256": "44ac0dadefcd67be00b0330d6440eb6cff753bd1a5d62aee7e0e66670bbb8940",
+        "utf8": "Preserve the pencilled labels\n"
+      },
+      "predecessor": {
+        "sha256": "60a17547d9962d13ec360fb5bc91867eac54c0837023be6ffac88eb3f51118e9",
+        "utf8": "Shelf C inventory r7, 212 indexed\n"
+      }
+    }
+  }
+}
