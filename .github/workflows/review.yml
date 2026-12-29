@@ -19,3 +19,5 @@ jobs:
       - run: sha256sum -c SHA256SUMS
       - run: cd continuation && python3 -B -m unittest -v test_update test_cli
       - run: python3 -B field-lab/check_exhibit.py
+      - name: Check cost comparisons and guarded updates
+        run: cd checks && python3 -B -m unittest -v test_checks
